@@ -8,6 +8,6 @@
 
 > Si ces images ressemblent à des wireframes, elles me paraissent (très) difficiles à libre/comprendre. Imprimez-les et mettez-les sous le nez d'un joueur (ou [de plusieurs](https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/)) de MOBA quelconque et de voir ce que lui vous raconte. AMHA, ils ne doivent pas manquer dans les couloirs de la HE-ARC.
 >
-> Rien ne vous empêche de faire plusieurs itérations en parallèle de vos progressions de Rails. Découvrir ces utilisateurs, sa problématique peut se faire en même temps que sous attaquer les problèmes techniques (Rails et peut-être $P(B|a)$yes)).
+> Rien ne vous empêche de faire plusieurs itérations en parallèle de vos progressions de Rails. Découvrir ces utilisateurs, sa problématique peut se faire en même temps que sous attaquer les problèmes techniques (Rails et peut-être Bayes).
 >
 > _Yoan_
