@@ -1,0 +1,3 @@
+- [Gabriel Freitas](https://github.com/CrumbleZ)
+- [Quentin Jeanmonod](https://github.com/roflolilolmao)
+- [Claudia Gheorghe](https://github.com/klaug)
