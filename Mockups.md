@@ -15,4 +15,4 @@
 >> Selon un ami, il trouverait préférable d'avoir une simple liste des éléments catégorisés de manière très basique. Dans le cas de DotA 2, selon leur attribut principal (force, agilité, intelligence) comme on peut le voir sur le [site officiel](http://www.dota2.com/heroes/) ou sur [Gamepedia](http://dota2.gamepedia.com/Heroes?version=2d042cee6fa063d348ded62efc479e69). Selon lui, c'est une information qui est facile à appréhender pour catégoriser les personnages comparé à leur rôle ou leur appartenance dans le _lore_.
 >> Ce sera aussi certainement plus facile à implémenter que le système de flèches et de liens, mais on perds en swag :S (ce dernier avis, parfaitement subjectif, n'est pas forcément à considérer)
 >>
->> Crumble_Z
+>> _Crumble_Z_
