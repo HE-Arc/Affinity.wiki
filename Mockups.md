@@ -16,3 +16,12 @@
 >> Ce sera aussi certainement plus facile à implémenter que le système de flèches et de liens, mais on perds en swag :S (ce dernier avis, parfaitement subjectif, n'est pas forcément à considérer)
 >>
 >> _Crumble_Z_
+
+>>> L'implémentation n'est pas un problème. La compréhension en est un. Pour vous aidez, prenez une activité où _Affinity_ va permettre au joueur de pas trop paraître pour un n00b (par exemple). Il rejoint ces potes/potines dans une partie de DotA 2 et n'a joué depuis un moment. _Affinity_ va lui permettre de choisir un joueur de manière assistée qui sera adapté à la configuration du jeu connue au moment de son choix.
+>>>
+>>> _“The most important property of a program is whether it accomplishes the intention of its user.”_
+― C.A.R. Hoare 
+>>>
+>>> Votre ami va vous dire ce qu'il connait et non ce dont il a besoin. Perdre le swag naturel de votre projet serait en effet dommageable pour les présentations de fin de module.
+>>>
+>>> _Yoan_
