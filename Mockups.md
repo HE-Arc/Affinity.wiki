@@ -25,3 +25,6 @@
 >>> Votre ami va vous dire ce qu'il connait et non ce dont il a besoin. Perdre le swag naturel de votre projet serait en effet dommageable pour les présentations de fin de module.
 >>>
 >>> _Yoan_
+>>>> Un autre MOBA avec des données qui semblent ressembler à ce que vous voulez obtenir. E.g.: http://www.hero.gg/hero/diablo
+>>>>
+>>>> _Yoan_
