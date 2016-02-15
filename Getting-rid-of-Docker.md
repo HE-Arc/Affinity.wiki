@@ -8,6 +8,8 @@ Docker and it's VMs are quite a heavy to develop with Ruby on Windows. Here's a 
 
 Your project is now independent of docker. There may still be some work to do, according to databases, but you can use Ruby on Rails on a regular Windows console without getting in Docker
 
+_Gabriel "Crumble_Z" Freitas_
 
-
-> Gabriel "Crumble_Z" Freitas
+> Getting rid of Windows? ;-)
+>
+> _Yoan_
