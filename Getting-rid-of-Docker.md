@@ -11,5 +11,16 @@ Your project is now independent of docker. There may still be some work to do, a
 _Gabriel "Crumble_Z" Freitas_
 
 > Getting rid of Windows? ;-)
+>> _“It is unfortunate that he still has nonfree software in his computer. He needs to defenestrate it (which means, either throw Windows out of the computer or throw the computer out of the window).”_
+>>
+>> RMS
+>
+> Railsinstaller will give you SQLite out of the box. Although, you may have to rely on even more tricks to get Postgres or MySQL working as well. Good luck!
+>
+> You can make it lighter by removing the non required linked containers, e.g. memcached and mysql if you only want to use redis and postgres.
+>
+> If it is still not enough, I'd use a simple vagrant VM instead.
+>
+> If it is still not enough, go with the Nitrous or Cloud9 alternative.
 >
 > _Yoan_
